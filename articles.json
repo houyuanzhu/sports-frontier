@@ -1,5 +1,69 @@
 [
   {
+    "slug": "info-9173efae0f1acd24b18d",
+    "id": "9173efae0f1acd24b18d",
+    "title": "上海市体育局关于2027年上海市体育科技项目立项的通知",
+    "summary": "来源：上海体育。本站仅整理公开标题与事实字段，完整内容请阅读官方原文。",
+    "category": "headlines",
+    "publishedAt": "2026-12-04",
+    "datePrecision": "day",
+    "publicationTimezone": "Asia/Shanghai",
+    "rawPublishedAt": "2026-12-04",
+    "source": "上海体育",
+    "sourceId": "shanghai-notices",
+    "sourceChannel": "上海市体育局·公告通知",
+    "url": "https://tyj.sh.gov.cn/ggtz/20261204/de06f95c56514e9fb55937f959f64caf.html",
+    "collectedAt": "2026-12-04T04:47:53.483Z",
+    "firstIndexedAt": "2026-12-04T04:47:53.483Z",
+    "demo": false,
+    "minutes": 1,
+    "art": "track",
+    "classificationRule": "已核验体育栏目默认分类",
+    "contentType": "official-index",
+    "contentHash": "e4cd17bc8a818986427c0244a94c188ddd46426cd6e381487b35f950d7d5c343",
+    "rightsMode": "metadata-only",
+    "opportunity": null,
+    "body": [
+      {
+        "heading": "官方信息索引",
+        "text": "本条仅记录官方公开标题、来源、日期和原文入口，不转载正文、图片或附件，也不生成政策解读、科研结论或趋势预测。"
+      }
+    ],
+    "region": null
+  },
+  {
+    "slug": "info-a646f33e7c3da8332006",
+    "id": "a646f33e7c3da8332006",
+    "title": "国家体育总局科教司一级调研员隆胜军接受纪律审查和监察调查",
+    "summary": "来源：驻体育总局纪检监察组。本站仅整理公开标题与事实字段，完整内容请阅读官方原文。",
+    "category": "headlines",
+    "publishedAt": "2026-12-04",
+    "datePrecision": "day",
+    "publicationTimezone": "Asia/Shanghai",
+    "rawPublishedAt": "2026-12-04",
+    "source": "驻体育总局纪检监察组",
+    "sourceId": "sport-notices",
+    "sourceChannel": "国家体育总局·通知公告",
+    "url": "https://www.sport.gov.cn/n315/n20001395/c30213405/content.html",
+    "collectedAt": "2026-12-04T04:47:53.483Z",
+    "firstIndexedAt": "2026-12-04T04:47:53.483Z",
+    "demo": false,
+    "minutes": 1,
+    "art": "track",
+    "classificationRule": "已核验体育栏目默认分类",
+    "contentType": "official-index",
+    "contentHash": "eb6708ab73f8bd797c44aee7121b0cca6e85b323fda8717fcc86195e94a428c9",
+    "rightsMode": "metadata-only",
+    "opportunity": null,
+    "body": [
+      {
+        "heading": "官方信息索引",
+        "text": "本条仅记录官方公开标题、来源、日期和原文入口，不转载正文、图片或附件，也不生成政策解读、科研结论或趋势预测。"
+      }
+    ],
+    "region": null
+  },
+  {
     "slug": "info-9fa8e17634797d80cfbf",
     "id": "9fa8e17634797d80cfbf",
     "title": "2025年度上海市体育产业统计公告",
