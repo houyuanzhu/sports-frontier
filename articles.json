@@ -1,5 +1,101 @@
 [
   {
+    "slug": "info-9fa8e17634797d80cfbf",
+    "id": "9fa8e17634797d80cfbf",
+    "title": "2025年度上海市体育产业统计公告",
+    "summary": "来源：上海体育。本站仅整理公开标题与事实字段，完整内容请阅读官方原文。",
+    "category": "headlines",
+    "publishedAt": "2026-12-03",
+    "datePrecision": "day",
+    "publicationTimezone": "Asia/Shanghai",
+    "rawPublishedAt": "2026-12-03",
+    "source": "上海体育",
+    "sourceId": "shanghai-notices",
+    "sourceChannel": "上海市体育局·公告通知",
+    "url": "https://tyj.sh.gov.cn/ggtz/20261203/f55e232f8a644a86a488e0d7bdacc0c1.html",
+    "collectedAt": "2026-12-04T01:00:37.572Z",
+    "firstIndexedAt": "2026-12-04T01:00:37.572Z",
+    "demo": false,
+    "minutes": 1,
+    "art": "track",
+    "classificationRule": "已核验体育栏目默认分类",
+    "contentType": "official-index",
+    "contentHash": "150126683a65d0607ee8df06222254cea4276a9e05e2f9352d2efed3b466eaa7",
+    "rightsMode": "metadata-only",
+    "opportunity": null,
+    "body": [
+      {
+        "heading": "官方信息索引",
+        "text": "本条仅记录官方公开标题、来源、日期和原文入口，不转载正文、图片或附件，也不生成政策解读、科研结论或趋势预测。"
+      }
+    ],
+    "region": null
+  },
+  {
+    "slug": "info-4a2b025849d0d4129585",
+    "id": "4a2b025849d0d4129585",
+    "title": "体育总局印发《关于改革完善竞技体育管理体制和运行机制的意见》的通知",
+    "summary": "来源：竞技体育司。本站仅整理公开标题与事实字段，完整内容请阅读官方原文。",
+    "category": "headlines",
+    "publishedAt": "2026-12-02",
+    "datePrecision": "day",
+    "publicationTimezone": "Asia/Shanghai",
+    "rawPublishedAt": "2026-12-02",
+    "source": "竞技体育司",
+    "sourceId": "sport-notices",
+    "sourceChannel": "国家体育总局·通知公告",
+    "url": "https://www.sport.gov.cn/n315/n20001395/c30203041/content.html",
+    "collectedAt": "2026-12-04T01:00:37.572Z",
+    "firstIndexedAt": "2026-12-04T01:00:37.572Z",
+    "demo": false,
+    "minutes": 1,
+    "art": "track",
+    "classificationRule": "已核验体育栏目默认分类",
+    "contentType": "official-index",
+    "contentHash": "60f2a79620dd6099d6973fcc6dd70b99ba17c3f83ccb51c77ed697106d552351",
+    "rightsMode": "metadata-only",
+    "opportunity": null,
+    "body": [
+      {
+        "heading": "官方信息索引",
+        "text": "本条仅记录官方公开标题、来源、日期和原文入口，不转载正文、图片或附件，也不生成政策解读、科研结论或趋势预测。"
+      }
+    ],
+    "region": null
+  },
+  {
+    "slug": "info-a4855cd533b517a1802c",
+    "id": "a4855cd533b517a1802c",
+    "title": "2026年12月上海市国际国内体育赛事计划",
+    "summary": "来源：上海体育。本站仅整理公开标题与事实字段，完整内容请阅读官方原文。",
+    "category": "headlines",
+    "publishedAt": "2026-12-02",
+    "datePrecision": "day",
+    "publicationTimezone": "Asia/Shanghai",
+    "rawPublishedAt": "2026-12-02",
+    "source": "上海体育",
+    "sourceId": "shanghai-notices",
+    "sourceChannel": "上海市体育局·公告通知",
+    "url": "https://tyj.sh.gov.cn/ggtz/20261202/5715ae3172d3471ebf916a3208e9143a.html",
+    "collectedAt": "2026-12-04T01:00:37.572Z",
+    "firstIndexedAt": "2026-12-04T01:00:37.572Z",
+    "demo": false,
+    "minutes": 1,
+    "art": "track",
+    "classificationRule": "已核验体育栏目默认分类",
+    "contentType": "official-index",
+    "contentHash": "f149bbaee3c074f63a752506a0880d488f371b4ce8dadb1e5937a31581e6e020",
+    "rightsMode": "metadata-only",
+    "opportunity": null,
+    "body": [
+      {
+        "heading": "官方信息索引",
+        "text": "本条仅记录官方公开标题、来源、日期和原文入口，不转载正文、图片或附件，也不生成政策解读、科研结论或趋势预测。"
+      }
+    ],
+    "region": null
+  },
+  {
     "slug": "info-53d48cac24cc5ea9655e",
     "id": "53d48cac24cc5ea9655e",
     "title": "北京市体育局 北京市教育委员会关于印发《2026年北京市中小学生排球冠军赛竞赛规程》的通知",

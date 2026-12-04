@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "9fa8e17634797d80cfbf",
+      "slug": "info-9fa8e17634797d80cfbf",
+      "url": "https://tyj.sh.gov.cn/ggtz/20261203/f55e232f8a644a86a488e0d7bdacc0c1.html",
+      "titleHash": "62074e19639e153cc82e829220d6ce2f0eba48459ffe45231699d4075443522a",
+      "publishedAt": "2026-12-03",
+      "firstIndexedAt": "2026-12-04T01:00:37.572Z"
+    },
+    {
+      "id": "4a2b025849d0d4129585",
+      "slug": "info-4a2b025849d0d4129585",
+      "url": "https://www.sport.gov.cn/n315/n20001395/c30203041/content.html",
+      "titleHash": "bb74e7dee79a0273a6bb9eee0811e765f5c994f66470ae03151f7bbabb85ff79",
+      "publishedAt": "2026-12-02",
+      "firstIndexedAt": "2026-12-04T01:00:37.572Z"
+    },
+    {
+      "id": "a4855cd533b517a1802c",
+      "slug": "info-a4855cd533b517a1802c",
+      "url": "https://tyj.sh.gov.cn/ggtz/20261202/5715ae3172d3471ebf916a3208e9143a.html",
+      "titleHash": "2a1f63aed923dafef6ab6e05541e93a9292a1fb56857c90898f3f79eea16dcd1",
+      "publishedAt": "2026-12-02",
+      "firstIndexedAt": "2026-12-04T01:00:37.572Z"
+    },
+    {
       "id": "53d48cac24cc5ea9655e",
       "slug": "info-53d48cac24cc5ea9655e",
       "url": "https://tyj.beijing.gov.cn/bjsports/zfxxgk_/tzgg40/2026113017492993731/index.html",
@@ -298,5 +322,5 @@
       "firstIndexedAt": "2026-11-06T08:50:22.345Z"
     }
   ],
-  "lastCheckedAt": "2026-12-01T15:57:24.028Z"
+  "lastCheckedAt": "2026-12-04T01:00:37.572Z"
 }
