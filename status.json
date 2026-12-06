@@ -1,38 +1,29 @@
 {
-  "checkedAt": "2026-12-06T07:22:31.222Z",
-  "finishedAt": "2026-12-06T07:24:13.216Z",
-  "collectionMode": "normal",
+  "checkedAt": "2026-12-06T12:35:36.469Z",
+  "finishedAt": "2026-12-06T12:35:37.281Z",
+  "collectionMode": "recovery",
   "recoveryAttempts": {
-    "xiamen-news": "2026-12-05",
-    "xiamen-notices": "2026-12-05",
+    "xiamen-news": "2026-12-06",
+    "xiamen-notices": "2026-12-06",
     "beijing-sports": "2026-11-21",
     "beijing-notices": "2026-11-21"
   },
   "scannedSourceIds": [
-    "sport-notices",
-    "shanghai-policy",
-    "shanghai-notices",
-    "beijing-sports",
-    "beijing-notices",
-    "fujian-sports",
-    "fujian-events",
     "xiamen-news",
-    "xiamen-notices",
-    "crossref-sports-engineering",
-    "crossref-sports-biomechanics"
+    "xiamen-notices"
   ],
-  "runId": "47622509269",
-  "schedule": "10 0 * * *",
+  "runId": "47650104868",
+  "schedule": "37 3 * * *",
   "state": "partial",
   "newCount": 0,
   "candidateCount": 0,
-  "duplicateCount": 19,
+  "duplicateCount": 0,
   "heldCount": 0,
   "reviewCount": 0,
-  "attempts": 114,
-  "retries": 2,
+  "attempts": 1,
+  "retries": 0,
   "lastContentPublishedAt": "2026-12-04",
-  "latestCandidatePublishedAt": "2026-12-04",
+  "latestCandidatePublishedAt": null,
   "storedCount": 42,
   "autoPublish": true,
   "message": "检查完成，没有通过核验的新增资讯。",
@@ -1154,7 +1145,7 @@
       "name": "厦门市体育局·体育新闻",
       "url": "https://sports.xm.gov.cn/tyxw/",
       "status": "failed",
-      "checkedAt": "2026-12-06T07:22:31.222Z",
+      "checkedAt": "2026-12-06T12:35:36.469Z",
       "skipped": [],
       "error": "fetch failed",
       "issue": {
@@ -1165,14 +1156,14 @@
         "message": "fetch failed"
       },
       "acceptedCount": 0,
-      "lastAttemptAt": "2026-12-06T07:24:13.216Z"
+      "lastAttemptAt": "2026-12-06T12:35:37.281Z"
     },
     {
       "sourceId": "xiamen-notices",
       "name": "厦门市体育局·通知公告",
       "url": "https://sports.xm.gov.cn/tzgg/",
       "status": "failed",
-      "checkedAt": "2026-12-06T07:22:31.222Z",
+      "checkedAt": "2026-12-06T12:35:36.469Z",
       "skipped": [],
       "error": "fetch failed",
       "issue": {
@@ -1183,7 +1174,7 @@
         "message": "fetch failed"
       },
       "acceptedCount": 0,
-      "lastAttemptAt": "2026-12-06T07:24:13.216Z"
+      "lastAttemptAt": "2026-12-06T12:35:37.281Z"
     },
     {
       "sourceId": "crossref-sports-engineering",
@@ -2574,12 +2565,6 @@
     "xiamen-news": {
       "recent": [
         {
-          "at": "2026-11-18T12:13:24.253Z",
-          "state": "failed",
-          "accepted": 0,
-          "new": 0
-        },
-        {
           "at": "2026-11-19T07:18:15.121Z",
           "state": "failed",
           "accepted": 0,
@@ -2752,6 +2737,12 @@
           "state": "failed",
           "accepted": 0,
           "new": 0
+        },
+        {
+          "at": "2026-12-06T12:35:37.281Z",
+          "state": "failed",
+          "accepted": 0,
+          "new": 0
         }
       ],
       "attempts": 30,
@@ -2759,19 +2750,13 @@
       "partial": 0,
       "lastSuccessAt": null,
       "failureSince": "2026-11-08T08:08:20.331Z",
-      "failureMs": 2416552885,
+      "failureMs": 2435236950,
       "publishedCount": 0,
       "consecutiveSuccesses": 0
     },
     "xiamen-notices": {
       "recent": [
         {
-          "at": "2026-11-18T12:13:24.253Z",
-          "state": "failed",
-          "accepted": 0,
-          "new": 0
-        },
-        {
           "at": "2026-11-19T07:18:15.121Z",
           "state": "failed",
           "accepted": 0,
@@ -2944,6 +2929,12 @@
           "state": "failed",
           "accepted": 0,
           "new": 0
+        },
+        {
+          "at": "2026-12-06T12:35:37.281Z",
+          "state": "failed",
+          "accepted": 0,
+          "new": 0
         }
       ],
       "attempts": 30,
@@ -2951,7 +2942,7 @@
       "partial": 0,
       "lastSuccessAt": null,
       "failureSince": "2026-11-08T08:08:20.331Z",
-      "failureMs": 2416552885,
+      "failureMs": 2435236950,
       "publishedCount": 0,
       "consecutiveSuccesses": 0
     },
@@ -3342,14 +3333,14 @@
   },
   "quality": {
     "duplicateCandidates": {
-      "numerator": 19,
-      "denominator": 19
+      "numerator": 0,
+      "denominator": 0
     },
     "candidateExclusion": {
-      "numerator": 83,
-      "denominator": 102
+      "numerator": 0,
+      "denominator": 0
     },
-    "exclusions": 83,
+    "exclusions": 0,
     "publishedRecordErrors": {
       "numerator": 0,
       "denominator": 27
@@ -3517,10 +3508,10 @@
       "runId": "47520429605"
     },
     "2026-12-06": {
-      "checkedAt": "2026-12-06T07:22:31.222Z",
+      "checkedAt": "2026-12-06T12:35:36.469Z",
       "state": "partial",
       "newCount": 0,
-      "runId": "47622509269"
+      "runId": "47650104868"
     }
   },
   "auditQueue": [
