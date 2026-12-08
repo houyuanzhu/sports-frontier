@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-07T14:11:07.052Z",
-  "finishedAt": "2026-12-07T14:11:07.887Z",
-  "collectionMode": "recovery",
+  "checkedAt": "2026-12-08T10:51:58.302Z",
+  "finishedAt": "2026-12-08T10:53:52.289Z",
+  "collectionMode": "normal",
   "recoveryAttempts": {
     "xiamen-news": "2026-12-07",
     "xiamen-notices": "2026-12-07",
@@ -9,21 +9,30 @@
     "beijing-notices": "2026-11-21"
   },
   "scannedSourceIds": [
+    "sport-notices",
+    "shanghai-policy",
+    "shanghai-notices",
+    "beijing-sports",
+    "beijing-notices",
+    "fujian-sports",
+    "fujian-events",
     "xiamen-news",
-    "xiamen-notices"
+    "xiamen-notices",
+    "crossref-sports-engineering",
+    "crossref-sports-biomechanics"
   ],
-  "runId": "47838782143",
-  "schedule": "37 3 * * *",
+  "runId": "48043992913",
+  "schedule": "10 0 * * *",
   "state": "partial",
   "newCount": 0,
   "candidateCount": 0,
-  "duplicateCount": 0,
+  "duplicateCount": 19,
   "heldCount": 0,
   "reviewCount": 0,
-  "attempts": 1,
-  "retries": 0,
+  "attempts": 117,
+  "retries": 5,
   "lastContentPublishedAt": "2026-12-04",
-  "latestCandidatePublishedAt": null,
+  "latestCandidatePublishedAt": "2026-12-04",
   "storedCount": 42,
   "autoPublish": true,
   "message": "检查完成，没有通过核验的新增资讯。",
@@ -36,7 +45,7 @@
       "httpStatus": 200,
       "robotsStatus": 404,
       "method": "公开 HTML 元数据",
-      "checkedAt": "2026-12-07T07:56:52.788Z",
+      "checkedAt": "2026-12-08T10:51:58.302Z",
       "pages": [
         {
           "url": "https://www.sport.gov.cn/n315/n20001395/index.html",
@@ -116,7 +125,7 @@
         }
       ],
       "acceptedCount": 2,
-      "lastAttemptAt": "2026-12-07T07:58:36.463Z"
+      "lastAttemptAt": "2026-12-08T10:53:52.289Z"
     },
     {
       "sourceId": "shanghai-policy",
@@ -126,7 +135,7 @@
       "httpStatus": 200,
       "robotsStatus": 404,
       "method": "公开 HTML 元数据",
-      "checkedAt": "2026-12-07T07:56:52.788Z",
+      "checkedAt": "2026-12-08T10:51:58.302Z",
       "pages": [
         {
           "url": "https://tyj.sh.gov.cn/fgcxxgk/index.html",
@@ -228,7 +237,7 @@
         }
       ],
       "acceptedCount": 3,
-      "lastAttemptAt": "2026-12-07T07:58:36.463Z"
+      "lastAttemptAt": "2026-12-08T10:53:52.289Z"
     },
     {
       "sourceId": "shanghai-notices",
@@ -238,7 +247,7 @@
       "httpStatus": 200,
       "robotsStatus": 404,
       "method": "公开 HTML 元数据",
-      "checkedAt": "2026-12-07T07:56:52.788Z",
+      "checkedAt": "2026-12-08T10:51:58.302Z",
       "pages": [
         {
           "url": "https://tyj.sh.gov.cn/ggtz/index.html",
@@ -373,7 +382,7 @@
         }
       ],
       "acceptedCount": 3,
-      "lastAttemptAt": "2026-12-07T07:58:36.463Z"
+      "lastAttemptAt": "2026-12-08T10:53:52.289Z"
     },
     {
       "sourceId": "beijing-sports",
@@ -383,7 +392,7 @@
       "httpStatus": 200,
       "robotsStatus": 404,
       "method": "公开 HTML 元数据",
-      "checkedAt": "2026-12-07T07:56:52.788Z",
+      "checkedAt": "2026-12-08T10:51:58.302Z",
       "pages": [
         {
           "url": "https://tyj.beijing.gov.cn/bjsports/gzdt84/zwdt/index.html",
@@ -405,6 +414,50 @@
       "pinnedCount": 0,
       "notFetchedCount": 46,
       "skipped": [
+        {
+          "url": "https://tyj.beijing.gov.cn/bjsports/gzdt84/zwdt/2026120814182130932/index.html",
+          "reason": "转载或未知原公开主体，未纳入发布许可范围",
+          "issue": {
+            "kind": "excluded",
+            "stage": "detail",
+            "http": null,
+            "code": null,
+            "message": "转载或未知原公开主体，未纳入发布许可范围"
+          }
+        },
+        {
+          "url": "https://tyj.beijing.gov.cn/bjsports/gzdt84/zwdt/2026120810183558048/index.html",
+          "reason": "转载或未知原公开主体，未纳入发布许可范围",
+          "issue": {
+            "kind": "excluded",
+            "stage": "detail",
+            "http": null,
+            "code": null,
+            "message": "转载或未知原公开主体，未纳入发布许可范围"
+          }
+        },
+        {
+          "url": "https://tyj.beijing.gov.cn/bjsports/gzdt84/zwdt/2026120810105613253/index.html",
+          "reason": "转载或未知原公开主体，未纳入发布许可范围",
+          "issue": {
+            "kind": "excluded",
+            "stage": "detail",
+            "http": null,
+            "code": null,
+            "message": "转载或未知原公开主体，未纳入发布许可范围"
+          }
+        },
+        {
+          "url": "https://tyj.beijing.gov.cn/bjsports/gzdt84/zwdt/2026120715533024153/index.html",
+          "reason": "转载或未知原公开主体，未纳入发布许可范围",
+          "issue": {
+            "kind": "excluded",
+            "stage": "detail",
+            "http": null,
+            "code": null,
+            "message": "转载或未知原公开主体，未纳入发布许可范围"
+          }
+        },
         {
           "url": "https://tyj.beijing.gov.cn/bjsports/gzdt84/zwdt/2026120614301896177/index.html",
           "reason": "缺少明确的专业栏目依据，留待人工核验",
@@ -514,54 +567,10 @@
             "code": null,
             "message": "转载或未知原公开主体，未纳入发布许可范围"
           }
-        },
-        {
-          "url": "https://tyj.beijing.gov.cn/bjsports/gzdt84/zwdt/2026113017150780022/index.html",
-          "reason": "转载或未知原公开主体，未纳入发布许可范围",
-          "issue": {
-            "kind": "excluded",
-            "stage": "detail",
-            "http": null,
-            "code": null,
-            "message": "转载或未知原公开主体，未纳入发布许可范围"
-          }
-        },
-        {
-          "url": "https://tyj.beijing.gov.cn/bjsports/gzdt84/zwdt/2026113017130119062/index.html",
-          "reason": "转载或未知原公开主体，未纳入发布许可范围",
-          "issue": {
-            "kind": "excluded",
-            "stage": "detail",
-            "http": null,
-            "code": null,
-            "message": "转载或未知原公开主体，未纳入发布许可范围"
-          }
-        },
-        {
-          "url": "https://tyj.beijing.gov.cn/bjsports/gzdt84/zwdt/2026113017113237689/index.html",
-          "reason": "转载或未知原公开主体，未纳入发布许可范围",
-          "issue": {
-            "kind": "excluded",
-            "stage": "detail",
-            "http": null,
-            "code": null,
-            "message": "转载或未知原公开主体，未纳入发布许可范围"
-          }
-        },
-        {
-          "url": "https://tyj.beijing.gov.cn/bjsports/gzdt84/zwdt/2026113015581671095/index.html",
-          "reason": "转载或未知原公开主体，未纳入发布许可范围",
-          "issue": {
-            "kind": "excluded",
-            "stage": "detail",
-            "http": null,
-            "code": null,
-            "message": "转载或未知原公开主体，未纳入发布许可范围"
-          }
         }
       ],
       "acceptedCount": 0,
-      "lastAttemptAt": "2026-12-07T07:58:36.463Z"
+      "lastAttemptAt": "2026-12-08T10:53:52.289Z"
     },
     {
       "sourceId": "beijing-notices",
@@ -571,7 +580,7 @@
       "httpStatus": 200,
       "robotsStatus": 404,
       "method": "公开 HTML 元数据",
-      "checkedAt": "2026-12-07T07:56:52.788Z",
+      "checkedAt": "2026-12-08T10:51:58.302Z",
       "pages": [
         {
           "url": "https://tyj.beijing.gov.cn/bjsports/zfxxgk_/tzgg40/index.html",
@@ -593,6 +602,28 @@
       "pinnedCount": 0,
       "notFetchedCount": 46,
       "skipped": [
+        {
+          "url": "https://tyj.beijing.gov.cn/bjsports/zfxxgk_/tzgg40/2026120816073893303/index.html",
+          "reason": "转载或未知原公开主体，未纳入发布许可范围",
+          "issue": {
+            "kind": "excluded",
+            "stage": "detail",
+            "http": null,
+            "code": null,
+            "message": "转载或未知原公开主体，未纳入发布许可范围"
+          }
+        },
+        {
+          "url": "https://tyj.beijing.gov.cn/bjsports/zfxxgk_/tzgg40/2026120816060768541/index.html",
+          "reason": "转载或未知原公开主体，未纳入发布许可范围",
+          "issue": {
+            "kind": "excluded",
+            "stage": "detail",
+            "http": null,
+            "code": null,
+            "message": "转载或未知原公开主体，未纳入发布许可范围"
+          }
+        },
         {
           "url": "https://tyj.beijing.gov.cn/bjsports/zfxxgk_/tzgg40/2026120711221377346/index.html",
           "reason": "非明确科研机会或个人名单，跳过",
@@ -713,32 +744,10 @@
             "code": null,
             "message": "非体育专业资讯或行政名单，跳过"
           }
-        },
-        {
-          "url": "https://tyj.beijing.gov.cn/bjsports/zfxxgk_/tzgg40/744162510/index.html",
-          "reason": "非体育专业资讯或行政名单，跳过",
-          "issue": {
-            "kind": "excluded",
-            "stage": "detail",
-            "http": null,
-            "code": null,
-            "message": "非体育专业资讯或行政名单，跳过"
-          }
-        },
-        {
-          "url": "https://tyj.beijing.gov.cn/bjsports/zfxxgk_/tzgg40/744162457/index.html",
-          "reason": "缺少明确的专业栏目依据，留待人工核验",
-          "issue": {
-            "kind": "excluded",
-            "stage": "detail",
-            "http": null,
-            "code": null,
-            "message": "缺少明确的专业栏目依据，留待人工核验"
-          }
         }
       ],
       "acceptedCount": 1,
-      "lastAttemptAt": "2026-12-07T07:58:36.463Z"
+      "lastAttemptAt": "2026-12-08T10:53:52.289Z"
     },
     {
       "sourceId": "fujian-sports",
@@ -748,7 +757,7 @@
       "httpStatus": 200,
       "robotsStatus": 404,
       "method": "公开 HTML 元数据",
-      "checkedAt": "2026-12-07T07:56:52.788Z",
+      "checkedAt": "2026-12-08T10:51:58.302Z",
       "pages": [
         {
           "url": "https://tyj.fujian.gov.cn/zwgk/gzdt/",
@@ -960,7 +969,7 @@
         }
       ],
       "acceptedCount": 0,
-      "lastAttemptAt": "2026-12-07T07:58:36.463Z"
+      "lastAttemptAt": "2026-12-08T10:53:52.289Z"
     },
     {
       "sourceId": "fujian-events",
@@ -970,7 +979,7 @@
       "httpStatus": 200,
       "robotsStatus": 404,
       "method": "公开 HTML 元数据",
-      "checkedAt": "2026-12-07T07:56:52.788Z",
+      "checkedAt": "2026-12-08T10:51:58.302Z",
       "pages": [
         {
           "url": "https://tyj.fujian.gov.cn/zwgk/gzdt/jjty/",
@@ -1138,14 +1147,14 @@
         }
       ],
       "acceptedCount": 0,
-      "lastAttemptAt": "2026-12-07T07:58:36.463Z"
+      "lastAttemptAt": "2026-12-08T10:53:52.289Z"
     },
     {
       "sourceId": "xiamen-news",
       "name": "厦门市体育局·体育新闻",
       "url": "https://sports.xm.gov.cn/tyxw/",
       "status": "failed",
-      "checkedAt": "2026-12-07T14:11:07.052Z",
+      "checkedAt": "2026-12-08T10:51:58.302Z",
       "skipped": [],
       "error": "fetch failed",
       "issue": {
@@ -1156,14 +1165,14 @@
         "message": "fetch failed"
       },
       "acceptedCount": 0,
-      "lastAttemptAt": "2026-12-07T14:11:07.887Z"
+      "lastAttemptAt": "2026-12-08T10:53:52.289Z"
     },
     {
       "sourceId": "xiamen-notices",
       "name": "厦门市体育局·通知公告",
       "url": "https://sports.xm.gov.cn/tzgg/",
       "status": "failed",
-      "checkedAt": "2026-12-07T14:11:07.052Z",
+      "checkedAt": "2026-12-08T10:51:58.302Z",
       "skipped": [],
       "error": "fetch failed",
       "issue": {
@@ -1174,7 +1183,7 @@
         "message": "fetch failed"
       },
       "acceptedCount": 0,
-      "lastAttemptAt": "2026-12-07T14:11:07.887Z"
+      "lastAttemptAt": "2026-12-08T10:53:52.289Z"
     },
     {
       "sourceId": "crossref-sports-engineering",
@@ -1184,10 +1193,10 @@
       "httpStatus": 200,
       "robotsStatus": 404,
       "method": "Crossref 公共书目 API",
-      "checkedAt": "2026-12-07T07:56:52.788Z",
+      "checkedAt": "2026-12-08T10:51:58.302Z",
       "pages": [
         {
-          "url": "https://api.crossref.org/journals/1369-7072/works?filter=from-pub-date%3A2026-11-02%2Cuntil-pub-date%3A2026-12-07%2Ctype%3Ajournal-article&sort=published&order=desc&rows=8",
+          "url": "https://api.crossref.org/journals/1369-7072/works?filter=from-pub-date%3A2026-11-03%2Cuntil-pub-date%3A2026-12-08%2Ctype%3Ajournal-article&sort=published&order=desc&rows=8",
           "httpStatus": 200
         }
       ],
@@ -1206,7 +1215,7 @@
         }
       ],
       "acceptedCount": 2,
-      "lastAttemptAt": "2026-12-07T07:58:36.463Z"
+      "lastAttemptAt": "2026-12-08T10:53:52.289Z"
     },
     {
       "sourceId": "crossref-sports-biomechanics",
@@ -1216,28 +1225,22 @@
       "httpStatus": 200,
       "robotsStatus": 404,
       "method": "Crossref 公共书目 API",
-      "checkedAt": "2026-12-07T07:56:52.788Z",
+      "checkedAt": "2026-12-08T10:51:58.302Z",
       "pages": [
         {
-          "url": "https://api.crossref.org/journals/1476-3141/works?filter=from-pub-date%3A2026-11-02%2Cuntil-pub-date%3A2026-12-07%2Ctype%3Ajournal-article&sort=published&order=desc&rows=8",
+          "url": "https://api.crossref.org/journals/1476-3141/works?filter=from-pub-date%3A2026-11-03%2Cuntil-pub-date%3A2026-12-08%2Ctype%3Ajournal-article&sort=published&order=desc&rows=8",
           "httpStatus": 200
         }
       ],
       "seen": 8,
       "skipped": [],
       "acceptedCount": 8,
-      "lastAttemptAt": "2026-12-07T07:58:36.463Z"
+      "lastAttemptAt": "2026-12-08T10:53:52.289Z"
     }
   ],
   "sourceHistory": {
     "sport-notices": {
       "recent": [
-        {
-          "at": "2026-11-08T09:01:27.846Z",
-          "state": "partial",
-          "accepted": 2,
-          "new": 0
-        },
         {
           "at": "2026-11-08T09:35:31.102Z",
           "state": "partial",
@@ -1408,6 +1411,12 @@
         },
         {
           "at": "2026-12-07T07:58:36.463Z",
+          "state": "partial",
+          "accepted": 2,
+          "new": 0
+        },
+        {
+          "at": "2026-12-08T10:53:52.289Z",
           "state": "partial",
           "accepted": 2,
           "new": 0
@@ -1418,19 +1427,13 @@
       "partial": 30,
       "lastSuccessAt": null,
       "failureSince": "2026-11-08T08:08:20.331Z",
-      "failureMs": 2505016132,
+      "failureMs": 2601931958,
       "publishedCount": 4,
       "consecutiveSuccesses": 0
     },
     "shanghai-policy": {
       "recent": [
         {
-          "at": "2026-11-08T09:01:27.846Z",
-          "state": "success",
-          "accepted": 4,
-          "new": 0
-        },
-        {
           "at": "2026-11-08T09:35:31.102Z",
           "state": "success",
           "accepted": 4,
@@ -1603,25 +1606,25 @@
           "state": "success",
           "accepted": 3,
           "new": 0
+        },
+        {
+          "at": "2026-12-08T10:53:52.289Z",
+          "state": "success",
+          "accepted": 3,
+          "new": 0
         }
       ],
       "attempts": 30,
       "successes": 30,
       "partial": 0,
-      "lastSuccessAt": "2026-12-07T07:58:36.463Z",
+      "lastSuccessAt": "2026-12-08T10:53:52.289Z",
       "failureSince": null,
       "failureMs": 0,
       "publishedCount": 4,
-      "consecutiveSuccesses": 34
+      "consecutiveSuccesses": 35
     },
     "shanghai-notices": {
       "recent": [
-        {
-          "at": "2026-11-08T09:01:27.846Z",
-          "state": "success",
-          "accepted": 0,
-          "new": 0
-        },
         {
           "at": "2026-11-08T09:35:31.102Z",
           "state": "success",
@@ -1795,26 +1798,26 @@
           "state": "success",
           "accepted": 3,
           "new": 0
+        },
+        {
+          "at": "2026-12-08T10:53:52.289Z",
+          "state": "success",
+          "accepted": 3,
+          "new": 0
         }
       ],
       "attempts": 30,
       "successes": 30,
       "partial": 0,
-      "lastSuccessAt": "2026-12-07T07:58:36.463Z",
+      "lastSuccessAt": "2026-12-08T10:53:52.289Z",
       "failureSince": null,
       "failureMs": 0,
       "publishedCount": 4,
-      "consecutiveSuccesses": 34
+      "consecutiveSuccesses": 35
     },
     "beijing-sports": {
       "recent": [
         {
-          "at": "2026-11-09T06:41:26.108Z",
-          "state": "success",
-          "accepted": 0,
-          "new": 0
-        },
-        {
           "at": "2026-11-10T07:11:43.725Z",
           "state": "success",
           "accepted": 0,
@@ -1987,26 +1990,26 @@
           "state": "success",
           "accepted": 0,
           "new": 0
+        },
+        {
+          "at": "2026-12-08T10:53:52.289Z",
+          "state": "success",
+          "accepted": 0,
+          "new": 0
         }
       ],
       "attempts": 30,
       "successes": 28,
       "partial": 0,
-      "lastSuccessAt": "2026-12-07T07:58:36.463Z",
+      "lastSuccessAt": "2026-12-08T10:53:52.289Z",
       "failureSince": null,
       "failureMs": 0,
       "publishedCount": 1,
-      "consecutiveSuccesses": 16
+      "consecutiveSuccesses": 17
     },
     "beijing-notices": {
       "recent": [
         {
-          "at": "2026-11-09T06:41:26.108Z",
-          "state": "success",
-          "accepted": 4,
-          "new": 0
-        },
-        {
           "at": "2026-11-10T07:11:43.725Z",
           "state": "success",
           "accepted": 3,
@@ -2179,26 +2182,26 @@
           "state": "success",
           "accepted": 1,
           "new": 0
+        },
+        {
+          "at": "2026-12-08T10:53:52.289Z",
+          "state": "success",
+          "accepted": 1,
+          "new": 0
         }
       ],
       "attempts": 30,
       "successes": 28,
       "partial": 0,
-      "lastSuccessAt": "2026-12-07T07:58:36.463Z",
+      "lastSuccessAt": "2026-12-08T10:53:52.289Z",
       "failureSince": null,
       "failureMs": 0,
       "publishedCount": 5,
-      "consecutiveSuccesses": 16
+      "consecutiveSuccesses": 17
     },
     "fujian-sports": {
       "recent": [
         {
-          "at": "2026-11-08T09:01:27.846Z",
-          "state": "success",
-          "accepted": 1,
-          "new": 0
-        },
-        {
           "at": "2026-11-08T09:35:31.102Z",
           "state": "success",
           "accepted": 1,
@@ -2371,26 +2374,26 @@
           "state": "success",
           "accepted": 0,
           "new": 0
+        },
+        {
+          "at": "2026-12-08T10:53:52.289Z",
+          "state": "success",
+          "accepted": 0,
+          "new": 0
         }
       ],
       "attempts": 30,
       "successes": 30,
       "partial": 0,
-      "lastSuccessAt": "2026-12-07T07:58:36.463Z",
+      "lastSuccessAt": "2026-12-08T10:53:52.289Z",
       "failureSince": null,
       "failureMs": 0,
       "publishedCount": 1,
-      "consecutiveSuccesses": 34
+      "consecutiveSuccesses": 35
     },
     "fujian-events": {
       "recent": [
         {
-          "at": "2026-11-08T09:01:27.846Z",
-          "state": "success",
-          "accepted": 0,
-          "new": 0
-        },
-        {
           "at": "2026-11-08T09:35:31.102Z",
           "state": "success",
           "accepted": 0,
@@ -2563,25 +2566,25 @@
           "state": "success",
           "accepted": 0,
           "new": 0
+        },
+        {
+          "at": "2026-12-08T10:53:52.289Z",
+          "state": "success",
+          "accepted": 0,
+          "new": 0
         }
       ],
       "attempts": 30,
       "successes": 30,
       "partial": 0,
-      "lastSuccessAt": "2026-12-07T07:58:36.463Z",
+      "lastSuccessAt": "2026-12-08T10:53:52.289Z",
       "failureSince": null,
       "failureMs": 0,
       "publishedCount": 0,
-      "consecutiveSuccesses": 34
+      "consecutiveSuccesses": 35
     },
     "xiamen-news": {
       "recent": [
-        {
-          "at": "2026-11-20T12:09:49.097Z",
-          "state": "failed",
-          "accepted": 0,
-          "new": 0
-        },
         {
           "at": "2026-11-21T06:59:46.153Z",
           "state": "failed",
@@ -2755,6 +2758,12 @@
           "state": "failed",
           "accepted": 0,
           "new": 0
+        },
+        {
+          "at": "2026-12-08T10:53:52.289Z",
+          "state": "failed",
+          "accepted": 0,
+          "new": 0
         }
       ],
       "attempts": 30,
@@ -2762,19 +2771,13 @@
       "partial": 0,
       "lastSuccessAt": null,
       "failureSince": "2026-11-08T08:08:20.331Z",
-      "failureMs": 2527367556,
+      "failureMs": 2601931958,
       "publishedCount": 0,
       "consecutiveSuccesses": 0
     },
     "xiamen-notices": {
       "recent": [
         {
-          "at": "2026-11-20T12:09:49.097Z",
-          "state": "failed",
-          "accepted": 0,
-          "new": 0
-        },
-        {
           "at": "2026-11-21T06:59:46.153Z",
           "state": "failed",
           "accepted": 0,
@@ -2947,6 +2950,12 @@
           "state": "failed",
           "accepted": 0,
           "new": 0
+        },
+        {
+          "at": "2026-12-08T10:53:52.289Z",
+          "state": "failed",
+          "accepted": 0,
+          "new": 0
         }
       ],
       "attempts": 30,
@@ -2954,18 +2963,12 @@
       "partial": 0,
       "lastSuccessAt": null,
       "failureSince": "2026-11-08T08:08:20.331Z",
-      "failureMs": 2527367556,
+      "failureMs": 2601931958,
       "publishedCount": 0,
       "consecutiveSuccesses": 0
     },
     "crossref-sports-engineering": {
       "recent": [
-        {
-          "at": "2026-11-08T09:01:27.846Z",
-          "state": "success",
-          "accepted": 8,
-          "new": 0
-        },
         {
           "at": "2026-11-08T09:35:31.102Z",
           "state": "success",
@@ -3139,25 +3142,25 @@
           "state": "success",
           "accepted": 2,
           "new": 0
+        },
+        {
+          "at": "2026-12-08T10:53:52.289Z",
+          "state": "success",
+          "accepted": 2,
+          "new": 0
         }
       ],
       "attempts": 30,
       "successes": 30,
       "partial": 0,
-      "lastSuccessAt": "2026-12-07T07:58:36.463Z",
+      "lastSuccessAt": "2026-12-08T10:53:52.289Z",
       "failureSince": null,
       "failureMs": 0,
       "publishedCount": 10,
-      "consecutiveSuccesses": 34
+      "consecutiveSuccesses": 35
     },
     "crossref-sports-biomechanics": {
       "recent": [
-        {
-          "at": "2026-11-08T09:01:27.846Z",
-          "state": "success",
-          "accepted": 8,
-          "new": 0
-        },
         {
           "at": "2026-11-08T09:35:31.102Z",
           "state": "success",
@@ -3331,28 +3334,34 @@
           "state": "success",
           "accepted": 8,
           "new": 0
+        },
+        {
+          "at": "2026-12-08T10:53:52.289Z",
+          "state": "success",
+          "accepted": 8,
+          "new": 0
         }
       ],
       "attempts": 30,
       "successes": 30,
       "partial": 0,
-      "lastSuccessAt": "2026-12-07T07:58:36.463Z",
+      "lastSuccessAt": "2026-12-08T10:53:52.289Z",
       "failureSince": null,
       "failureMs": 0,
       "publishedCount": 13,
-      "consecutiveSuccesses": 34
+      "consecutiveSuccesses": 35
     }
   },
   "quality": {
     "duplicateCandidates": {
-      "numerator": 0,
-      "denominator": 0
+      "numerator": 19,
+      "denominator": 19
     },
     "candidateExclusion": {
-      "numerator": 0,
-      "denominator": 0
+      "numerator": 84,
+      "denominator": 103
     },
-    "exclusions": 0,
+    "exclusions": 84,
     "publishedRecordErrors": {
       "numerator": 0,
       "denominator": 27
@@ -3530,6 +3539,12 @@
       "state": "partial",
       "newCount": 0,
       "runId": "47838782143"
+    },
+    "2026-12-08": {
+      "checkedAt": "2026-12-08T10:51:58.302Z",
+      "state": "partial",
+      "newCount": 0,
+      "runId": "48043992913"
     }
   },
   "auditQueue": [
