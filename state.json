@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "e9904c48328e91ac7c1d",
+      "slug": "info-e9904c48328e91ac7c1d",
+      "url": "https://doi.org/10.1007/s12283-026-00584-1",
+      "titleHash": "49ee7ec26fe2ab75ed43c6d2c5c5048d7fdc0665eda832ef35809c631bc1e17c",
+      "publishedAt": "2026-12-09",
+      "firstIndexedAt": "2026-12-09T11:09:23.850Z"
+    },
+    {
+      "id": "8098917913dd3023a3cb",
+      "slug": "info-8098917913dd3023a3cb",
+      "url": "https://doi.org/10.1080/14763141.2026.2772054",
+      "titleHash": "2cabf37c35510389f929c78d47b75899e1dae42709e6aac91d6f62856743e825",
+      "publishedAt": "2026-12-08",
+      "firstIndexedAt": "2026-12-09T11:09:23.850Z"
+    },
+    {
+      "id": "da8bb7b9e127b3c3cfc3",
+      "slug": "info-da8bb7b9e127b3c3cfc3",
+      "url": "https://doi.org/10.1080/14763141.2026.2771382",
+      "titleHash": "3e5f2d91c7bd930c7044706012ebab457c834a2986e9b0924b77935c51fbb310",
+      "publishedAt": "2026-12-08",
+      "firstIndexedAt": "2026-12-09T11:09:23.850Z"
+    },
+    {
       "id": "9173efae0f1acd24b18d",
       "slug": "info-9173efae0f1acd24b18d",
       "url": "https://tyj.sh.gov.cn/ggtz/20261204/de06f95c56514e9fb55937f959f64caf.html",
@@ -338,5 +362,5 @@
       "firstIndexedAt": "2026-11-06T08:50:22.345Z"
     }
   ],
-  "lastCheckedAt": "2026-12-08T14:53:30.676Z"
+  "lastCheckedAt": "2026-12-09T11:09:23.850Z"
 }

@@ -1,5 +1,98 @@
 [
   {
+    "slug": "info-e9904c48328e91ac7c1d",
+    "id": "e9904c48328e91ac7c1d",
+    "title": "Instrumented mouthguard data quality across repeated use and structural damage in youth American football",
+    "summary": "Sports Engineering 论文书目。出版日期和 DOI 来自 Crossref。",
+    "category": "technology",
+    "publishedAt": "2026-12-09",
+    "datePrecision": "day",
+    "publicationTimezone": null,
+    "rawPublishedAt": "2026-12-09",
+    "source": "Sports Engineering",
+    "sourceId": "crossref-sports-engineering",
+    "sourceChannel": "Crossref · Sports Engineering",
+    "url": "https://doi.org/10.1007/s12283-026-00584-1",
+    "doi": "10.1007/s12283-026-00584-1",
+    "dateField": "published-online",
+    "collectedAt": "2026-12-09T11:09:23.850Z",
+    "firstIndexedAt": "2026-12-09T11:09:23.850Z",
+    "demo": false,
+    "minutes": 1,
+    "art": "orbit",
+    "classificationRule": "核验运动工程专刊 ISSN、期刊名和文献类型后列为体育技术书目",
+    "contentType": "research-index",
+    "rightsMode": "bibliographic-only",
+    "body": [
+      {
+        "heading": "书目说明",
+        "text": "本条提供原始英文题名、期刊、出版日期与 DOI。研究设计、证据强度和实际适用性需查阅论文并独立判断。"
+      }
+    ]
+  },
+  {
+    "slug": "info-8098917913dd3023a3cb",
+    "id": "8098917913dd3023a3cb",
+    "title": "Quantifying execution variability in the CMJ: phase-specific responses to sport practice",
+    "summary": "Sports Biomechanics 论文书目。出版日期和 DOI 来自 Crossref。",
+    "category": "science",
+    "publishedAt": "2026-12-08",
+    "datePrecision": "day",
+    "publicationTimezone": null,
+    "rawPublishedAt": "2026-12-08",
+    "source": "Sports Biomechanics",
+    "sourceId": "crossref-sports-biomechanics",
+    "sourceChannel": "Crossref · Sports Biomechanics",
+    "url": "https://doi.org/10.1080/14763141.2026.2772054",
+    "doi": "10.1080/14763141.2026.2772054",
+    "dateField": "published-online",
+    "collectedAt": "2026-12-09T11:09:23.850Z",
+    "firstIndexedAt": "2026-12-09T11:09:23.850Z",
+    "demo": false,
+    "minutes": 1,
+    "art": "lines",
+    "classificationRule": "核验运动生物力学专刊 ISSN、期刊名和文献类型后列为运动科学书目",
+    "contentType": "research-index",
+    "rightsMode": "bibliographic-only",
+    "body": [
+      {
+        "heading": "书目说明",
+        "text": "本条提供原始英文题名、期刊、出版日期与 DOI。研究设计、证据强度和实际适用性需查阅论文并独立判断。"
+      }
+    ]
+  },
+  {
+    "slug": "info-da8bb7b9e127b3c3cfc3",
+    "id": "da8bb7b9e127b3c3cfc3",
+    "title": "Spinal kinematics in elite track sprint cyclists: agreement between inertial measurement unit and marker-based measures and the association with cycle-specific benchmark tests",
+    "summary": "Sports Biomechanics 论文书目。出版日期和 DOI 来自 Crossref。",
+    "category": "science",
+    "publishedAt": "2026-12-08",
+    "datePrecision": "day",
+    "publicationTimezone": null,
+    "rawPublishedAt": "2026-12-08",
+    "source": "Sports Biomechanics",
+    "sourceId": "crossref-sports-biomechanics",
+    "sourceChannel": "Crossref · Sports Biomechanics",
+    "url": "https://doi.org/10.1080/14763141.2026.2771382",
+    "doi": "10.1080/14763141.2026.2771382",
+    "dateField": "published-online",
+    "collectedAt": "2026-12-09T11:09:23.850Z",
+    "firstIndexedAt": "2026-12-09T11:09:23.850Z",
+    "demo": false,
+    "minutes": 1,
+    "art": "lines",
+    "classificationRule": "核验运动生物力学专刊 ISSN、期刊名和文献类型后列为运动科学书目",
+    "contentType": "research-index",
+    "rightsMode": "bibliographic-only",
+    "body": [
+      {
+        "heading": "书目说明",
+        "text": "本条提供原始英文题名、期刊、出版日期与 DOI。研究设计、证据强度和实际适用性需查阅论文并独立判断。"
+      }
+    ]
+  },
+  {
     "slug": "info-9173efae0f1acd24b18d",
     "id": "9173efae0f1acd24b18d",
     "title": "上海市体育局关于2027年上海市体育科技项目立项的通知",
