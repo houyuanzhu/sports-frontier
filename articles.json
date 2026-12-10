@@ -1,5 +1,98 @@
 [
   {
+    "slug": "info-68474c2ce9cd2377f13c",
+    "id": "68474c2ce9cd2377f13c",
+    "title": "A functional data analysis approach for differentiating fatigue from non-fatigue in outdoor running using wearable sensor data",
+    "summary": "Sports Biomechanics 论文书目。出版日期和 DOI 来自 Crossref。",
+    "category": "science",
+    "publishedAt": "2026-12-09",
+    "datePrecision": "day",
+    "publicationTimezone": null,
+    "rawPublishedAt": "2026-12-09",
+    "source": "Sports Biomechanics",
+    "sourceId": "crossref-sports-biomechanics",
+    "sourceChannel": "Crossref · Sports Biomechanics",
+    "url": "https://doi.org/10.1080/14763141.2026.2766970",
+    "doi": "10.1080/14763141.2026.2766970",
+    "dateField": "published-online",
+    "collectedAt": "2026-12-10T14:21:37.990Z",
+    "firstIndexedAt": "2026-12-10T14:21:37.990Z",
+    "demo": false,
+    "minutes": 1,
+    "art": "lines",
+    "classificationRule": "核验运动生物力学专刊 ISSN、期刊名和文献类型后列为运动科学书目",
+    "contentType": "research-index",
+    "rightsMode": "bibliographic-only",
+    "body": [
+      {
+        "heading": "书目说明",
+        "text": "本条提供原始英文题名、期刊、出版日期与 DOI。研究设计、证据强度和实际适用性需查阅论文并独立判断。"
+      }
+    ]
+  },
+  {
+    "slug": "info-8d7f0a1a59184209da61",
+    "id": "8d7f0a1a59184209da61",
+    "title": "What is the relationship between mechanical stiffness and ball release speed in cricket fast bowling?",
+    "summary": "Sports Biomechanics 论文书目。出版日期和 DOI 来自 Crossref。",
+    "category": "science",
+    "publishedAt": "2026-12-09",
+    "datePrecision": "day",
+    "publicationTimezone": null,
+    "rawPublishedAt": "2026-12-09",
+    "source": "Sports Biomechanics",
+    "sourceId": "crossref-sports-biomechanics",
+    "sourceChannel": "Crossref · Sports Biomechanics",
+    "url": "https://doi.org/10.1080/14763141.2026.2768978",
+    "doi": "10.1080/14763141.2026.2768978",
+    "dateField": "published-online",
+    "collectedAt": "2026-12-10T14:21:37.990Z",
+    "firstIndexedAt": "2026-12-10T14:21:37.990Z",
+    "demo": false,
+    "minutes": 1,
+    "art": "lines",
+    "classificationRule": "核验运动生物力学专刊 ISSN、期刊名和文献类型后列为运动科学书目",
+    "contentType": "research-index",
+    "rightsMode": "bibliographic-only",
+    "body": [
+      {
+        "heading": "书目说明",
+        "text": "本条提供原始英文题名、期刊、出版日期与 DOI。研究设计、证据强度和实际适用性需查阅论文并独立判断。"
+      }
+    ]
+  },
+  {
+    "slug": "info-ad19bbea9840586566d5",
+    "id": "ad19bbea9840586566d5",
+    "title": "Season of strain: finite element-estimated brain strain from head acceleration events in male youth soccer",
+    "summary": "Sports Biomechanics 论文书目。出版日期和 DOI 来自 Crossref。",
+    "category": "science",
+    "publishedAt": "2026-12-09",
+    "datePrecision": "day",
+    "publicationTimezone": null,
+    "rawPublishedAt": "2026-12-09",
+    "source": "Sports Biomechanics",
+    "sourceId": "crossref-sports-biomechanics",
+    "sourceChannel": "Crossref · Sports Biomechanics",
+    "url": "https://doi.org/10.1080/14763141.2026.2764736",
+    "doi": "10.1080/14763141.2026.2764736",
+    "dateField": "published-online",
+    "collectedAt": "2026-12-10T14:21:37.990Z",
+    "firstIndexedAt": "2026-12-10T14:21:37.990Z",
+    "demo": false,
+    "minutes": 1,
+    "art": "lines",
+    "classificationRule": "核验运动生物力学专刊 ISSN、期刊名和文献类型后列为运动科学书目",
+    "contentType": "research-index",
+    "rightsMode": "bibliographic-only",
+    "body": [
+      {
+        "heading": "书目说明",
+        "text": "本条提供原始英文题名、期刊、出版日期与 DOI。研究设计、证据强度和实际适用性需查阅论文并独立判断。"
+      }
+    ]
+  },
+  {
     "slug": "info-e9904c48328e91ac7c1d",
     "id": "e9904c48328e91ac7c1d",
     "title": "Instrumented mouthguard data quality across repeated use and structural damage in youth American football",
@@ -21,6 +114,37 @@
     "minutes": 1,
     "art": "orbit",
     "classificationRule": "核验运动工程专刊 ISSN、期刊名和文献类型后列为体育技术书目",
+    "contentType": "research-index",
+    "rightsMode": "bibliographic-only",
+    "body": [
+      {
+        "heading": "书目说明",
+        "text": "本条提供原始英文题名、期刊、出版日期与 DOI。研究设计、证据强度和实际适用性需查阅论文并独立判断。"
+      }
+    ]
+  },
+  {
+    "slug": "info-ed9f4d5fb88a102827ff",
+    "id": "ed9f4d5fb88a102827ff",
+    "title": "Physiological load, but not acceleration metrics, change over the course of a 5-kilometre load carriage task",
+    "summary": "Sports Biomechanics 论文书目。出版日期和 DOI 来自 Crossref。",
+    "category": "science",
+    "publishedAt": "2026-12-09",
+    "datePrecision": "day",
+    "publicationTimezone": null,
+    "rawPublishedAt": "2026-12-09",
+    "source": "Sports Biomechanics",
+    "sourceId": "crossref-sports-biomechanics",
+    "sourceChannel": "Crossref · Sports Biomechanics",
+    "url": "https://doi.org/10.1080/14763141.2026.2770000",
+    "doi": "10.1080/14763141.2026.2770000",
+    "dateField": "published-online",
+    "collectedAt": "2026-12-10T14:21:37.990Z",
+    "firstIndexedAt": "2026-12-10T14:21:37.990Z",
+    "demo": false,
+    "minutes": 1,
+    "art": "lines",
+    "classificationRule": "核验运动生物力学专刊 ISSN、期刊名和文献类型后列为运动科学书目",
     "contentType": "research-index",
     "rightsMode": "bibliographic-only",
     "body": [

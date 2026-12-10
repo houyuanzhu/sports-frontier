@@ -2,12 +2,44 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "68474c2ce9cd2377f13c",
+      "slug": "info-68474c2ce9cd2377f13c",
+      "url": "https://doi.org/10.1080/14763141.2026.2766970",
+      "titleHash": "efe3e5a519cfb46de54ad039adc5be0e57041ade16ec0f0c59abdebde8ec13c7",
+      "publishedAt": "2026-12-09",
+      "firstIndexedAt": "2026-12-10T14:21:37.990Z"
+    },
+    {
+      "id": "8d7f0a1a59184209da61",
+      "slug": "info-8d7f0a1a59184209da61",
+      "url": "https://doi.org/10.1080/14763141.2026.2768978",
+      "titleHash": "fd01441561e68f5de43b31d60b574780542e47de29bfa7df619b46bf96a71b93",
+      "publishedAt": "2026-12-09",
+      "firstIndexedAt": "2026-12-10T14:21:37.990Z"
+    },
+    {
+      "id": "ad19bbea9840586566d5",
+      "slug": "info-ad19bbea9840586566d5",
+      "url": "https://doi.org/10.1080/14763141.2026.2764736",
+      "titleHash": "2f1c3bb523ee72d32217d33f8f2330a51bd83f215fc8a0b843f1cf281a5e4a6d",
+      "publishedAt": "2026-12-09",
+      "firstIndexedAt": "2026-12-10T14:21:37.990Z"
+    },
+    {
       "id": "e9904c48328e91ac7c1d",
       "slug": "info-e9904c48328e91ac7c1d",
       "url": "https://doi.org/10.1007/s12283-026-00584-1",
       "titleHash": "49ee7ec26fe2ab75ed43c6d2c5c5048d7fdc0665eda832ef35809c631bc1e17c",
       "publishedAt": "2026-12-09",
       "firstIndexedAt": "2026-12-09T11:09:23.850Z"
+    },
+    {
+      "id": "ed9f4d5fb88a102827ff",
+      "slug": "info-ed9f4d5fb88a102827ff",
+      "url": "https://doi.org/10.1080/14763141.2026.2770000",
+      "titleHash": "556822383670e5c449642ab1be298d8e571b355b9232ea00b992bb4253612bbb",
+      "publishedAt": "2026-12-09",
+      "firstIndexedAt": "2026-12-10T14:21:37.990Z"
     },
     {
       "id": "8098917913dd3023a3cb",
@@ -362,5 +394,5 @@
       "firstIndexedAt": "2026-11-06T08:50:22.345Z"
     }
   ],
-  "lastCheckedAt": "2026-12-09T11:09:23.850Z"
+  "lastCheckedAt": "2026-12-10T14:21:37.990Z"
 }
