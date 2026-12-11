@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "createdAt": "2026-12-10T14:21:37.990Z",
+  "createdAt": "2026-12-11T14:56:56.517Z",
   "sourceCommit": "9f338d4ef9d25df2fc938712c376d9b9719e87f4",
-  "baseDataSha": "22b0bae5b83ee6aa904c92ffb424ffcd0fcc9a4a",
+  "baseDataSha": "1b25c74f109ce0cea295f6129961b29183812451",
   "mode": "update",
-  "articleCount": 49
+  "articleCount": 51
 }

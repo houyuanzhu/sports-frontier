@@ -1,5 +1,68 @@
 [
   {
+    "slug": "info-9f04e981c8106afa71bd",
+    "id": "9f04e981c8106afa71bd",
+    "title": "中国体育仲裁委员会关于第三届全国青少年三大球运动会《特别程序仲裁员名册》的公告",
+    "summary": "来源：中国体育仲裁委员会。本站仅整理公开标题与事实字段，完整内容请阅读官方原文。",
+    "category": "headlines",
+    "publishedAt": "2026-12-11",
+    "datePrecision": "day",
+    "publicationTimezone": "Asia/Shanghai",
+    "rawPublishedAt": "2026-12-11",
+    "source": "中国体育仲裁委员会",
+    "sourceId": "sport-notices",
+    "sourceChannel": "国家体育总局·通知公告",
+    "url": "https://www.sport.gov.cn/n315/n20001395/c30234181/content.html",
+    "collectedAt": "2026-12-11T14:56:56.517Z",
+    "firstIndexedAt": "2026-12-11T14:56:56.517Z",
+    "demo": false,
+    "minutes": 1,
+    "art": "track",
+    "classificationRule": "已核验体育栏目默认分类",
+    "contentType": "official-index",
+    "contentHash": "35b66194cc82de435acfebe90891f0705e6cf0989cb48cd87ad8371d0cd87a80",
+    "rightsMode": "metadata-only",
+    "opportunity": null,
+    "body": [
+      {
+        "heading": "官方信息索引",
+        "text": "本条仅记录官方公开标题、来源、日期和原文入口，不转载正文、图片或附件，也不生成政策解读、科研结论或趋势预测。"
+      }
+    ],
+    "region": null
+  },
+  {
+    "slug": "info-c87de4e4d286dd7697bd",
+    "id": "c87de4e4d286dd7697bd",
+    "title": "Cushioned sports flooring effects on knee joint load estimates across dynamic activities",
+    "summary": "Sports Biomechanics 论文书目。出版日期和 DOI 来自 Crossref。",
+    "category": "science",
+    "publishedAt": "2026-12-11",
+    "datePrecision": "day",
+    "publicationTimezone": null,
+    "rawPublishedAt": "2026-12-11",
+    "source": "Sports Biomechanics",
+    "sourceId": "crossref-sports-biomechanics",
+    "sourceChannel": "Crossref · Sports Biomechanics",
+    "url": "https://doi.org/10.1080/14763141.2026.2766975",
+    "doi": "10.1080/14763141.2026.2766975",
+    "dateField": "published-online",
+    "collectedAt": "2026-12-11T14:56:56.517Z",
+    "firstIndexedAt": "2026-12-11T14:56:56.517Z",
+    "demo": false,
+    "minutes": 1,
+    "art": "lines",
+    "classificationRule": "核验运动生物力学专刊 ISSN、期刊名和文献类型后列为运动科学书目",
+    "contentType": "research-index",
+    "rightsMode": "bibliographic-only",
+    "body": [
+      {
+        "heading": "书目说明",
+        "text": "本条提供原始英文题名、期刊、出版日期与 DOI。研究设计、证据强度和实际适用性需查阅论文并独立判断。"
+      }
+    ]
+  },
+  {
     "slug": "info-68474c2ce9cd2377f13c",
     "id": "68474c2ce9cd2377f13c",
     "title": "A functional data analysis approach for differentiating fatigue from non-fatigue in outdoor running using wearable sensor data",
