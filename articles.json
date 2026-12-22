@@ -1,5 +1,100 @@
 [
   {
+    "slug": "info-147bacd59cda27b18d84",
+    "id": "147bacd59cda27b18d84",
+    "title": "中国篮球协会规划与法务部高级专员纪泓序接受监察调查",
+    "summary": "来源：驻体育总局纪检监察组。本站仅整理公开标题与事实字段，完整内容请阅读官方原文。",
+    "category": "policy",
+    "publishedAt": "2026-12-21",
+    "datePrecision": "day",
+    "publicationTimezone": "Asia/Shanghai",
+    "rawPublishedAt": "2026-12-21",
+    "source": "驻体育总局纪检监察组",
+    "sourceId": "sport-notices",
+    "sourceChannel": "国家体育总局·通知公告",
+    "url": "https://www.sport.gov.cn/n315/n20001395/c30251635/content.html",
+    "collectedAt": "2026-12-22T06:37:42.849Z",
+    "firstIndexedAt": "2026-12-22T06:37:42.849Z",
+    "demo": false,
+    "minutes": 1,
+    "art": "grid",
+    "classificationRule": "体育制度或标准文件标题",
+    "contentType": "official-index",
+    "contentHash": "7bb858f8c779c5c07d2233021fb8d37317ca07fa1bc0dfd5da05adf89327c291",
+    "rightsMode": "metadata-only",
+    "opportunity": null,
+    "body": [
+      {
+        "heading": "官方信息索引",
+        "text": "本条仅记录官方公开标题、来源、日期和原文入口，不转载正文、图片或附件，也不生成政策解读、科研结论或趋势预测。"
+      }
+    ],
+    "region": null
+  },
+  {
+    "slug": "info-5a9804a9881e3b7f139a",
+    "id": "5a9804a9881e3b7f139a",
+    "title": "中国篮球协会技术部副部长张密接受纪律审查和监察调查",
+    "summary": "来源：驻体育总局纪检监察组。本站仅整理公开标题与事实字段，完整内容请阅读官方原文。",
+    "category": "headlines",
+    "publishedAt": "2026-12-21",
+    "datePrecision": "day",
+    "publicationTimezone": "Asia/Shanghai",
+    "rawPublishedAt": "2026-12-21",
+    "source": "驻体育总局纪检监察组",
+    "sourceId": "sport-notices",
+    "sourceChannel": "国家体育总局·通知公告",
+    "url": "https://www.sport.gov.cn/n315/n20001395/c30251682/content.html",
+    "collectedAt": "2026-12-22T06:37:42.849Z",
+    "firstIndexedAt": "2026-12-22T06:37:42.849Z",
+    "demo": false,
+    "minutes": 1,
+    "art": "track",
+    "classificationRule": "已核验体育栏目默认分类",
+    "contentType": "official-index",
+    "contentHash": "bf863552cfc878b9dbfb22b9c4004a12c5965c99ff5ce97485ab0d173dcfbe52",
+    "rightsMode": "metadata-only",
+    "opportunity": null,
+    "body": [
+      {
+        "heading": "官方信息索引",
+        "text": "本条仅记录官方公开标题、来源、日期和原文入口，不转载正文、图片或附件，也不生成政策解读、科研结论或趋势预测。"
+      }
+    ],
+    "region": null
+  },
+  {
+    "slug": "info-d43a355ddb178e729fd2",
+    "id": "d43a355ddb178e729fd2",
+    "title": "The influence of task selection on limb symmetry in individuals 1–5 years post-anterior cruciate ligament reconstruction",
+    "summary": "Sports Biomechanics 论文书目。出版日期和 DOI 来自 Crossref。",
+    "category": "science",
+    "publishedAt": "2026-12-21",
+    "datePrecision": "day",
+    "publicationTimezone": null,
+    "rawPublishedAt": "2026-12-21",
+    "source": "Sports Biomechanics",
+    "sourceId": "crossref-sports-biomechanics",
+    "sourceChannel": "Crossref · Sports Biomechanics",
+    "url": "https://doi.org/10.1080/14763141.2026.2781253",
+    "doi": "10.1080/14763141.2026.2781253",
+    "dateField": "published-online",
+    "collectedAt": "2026-12-22T06:37:42.849Z",
+    "firstIndexedAt": "2026-12-22T06:37:42.849Z",
+    "demo": false,
+    "minutes": 1,
+    "art": "lines",
+    "classificationRule": "核验运动生物力学专刊 ISSN、期刊名和文献类型后列为运动科学书目",
+    "contentType": "research-index",
+    "rightsMode": "bibliographic-only",
+    "body": [
+      {
+        "heading": "书目说明",
+        "text": "本条提供原始英文题名、期刊、出版日期与 DOI。研究设计、证据强度和实际适用性需查阅论文并独立判断。"
+      }
+    ]
+  },
+  {
     "slug": "info-9f04e981c8106afa71bd",
     "id": "9f04e981c8106afa71bd",
     "title": "中国体育仲裁委员会关于第三届全国青少年三大球运动会《特别程序仲裁员名册》的公告",
