@@ -2,6 +2,14 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "b5513f00790e91fa80df",
+      "slug": "info-b5513f00790e91fa80df",
+      "url": "https://doi.org/10.1080/14763141.2026.2783618",
+      "titleHash": "242f69fe092e6cd9303ddf2655b523f9cc0cad85f2ff2a45d973d9b7b68a5f64",
+      "publishedAt": "2026-12-29",
+      "firstIndexedAt": "2026-12-30T06:07:51.783Z"
+    },
+    {
       "id": "147bacd59cda27b18d84",
       "slug": "info-147bacd59cda27b18d84",
       "url": "https://www.sport.gov.cn/n315/n20001395/c30251635/content.html",
@@ -434,5 +442,5 @@
       "firstIndexedAt": "2026-11-06T08:50:22.345Z"
     }
   ],
-  "lastCheckedAt": "2026-12-29T11:37:40.437Z"
+  "lastCheckedAt": "2026-12-30T06:07:51.783Z"
 }

@@ -1,5 +1,36 @@
 [
   {
+    "slug": "info-b5513f00790e91fa80df",
+    "id": "b5513f00790e91fa80df",
+    "title": "Lower body and trunk kinematics of the fencing lunge: effects of weapon, competition level, and sex",
+    "summary": "Sports Biomechanics 论文书目。出版日期和 DOI 来自 Crossref。",
+    "category": "science",
+    "publishedAt": "2026-12-29",
+    "datePrecision": "day",
+    "publicationTimezone": null,
+    "rawPublishedAt": "2026-12-29",
+    "source": "Sports Biomechanics",
+    "sourceId": "crossref-sports-biomechanics",
+    "sourceChannel": "Crossref · Sports Biomechanics",
+    "url": "https://doi.org/10.1080/14763141.2026.2783618",
+    "doi": "10.1080/14763141.2026.2783618",
+    "dateField": "published-online",
+    "collectedAt": "2026-12-30T06:07:51.783Z",
+    "firstIndexedAt": "2026-12-30T06:07:51.783Z",
+    "demo": false,
+    "minutes": 1,
+    "art": "lines",
+    "classificationRule": "核验运动生物力学专刊 ISSN、期刊名和文献类型后列为运动科学书目",
+    "contentType": "research-index",
+    "rightsMode": "bibliographic-only",
+    "body": [
+      {
+        "heading": "书目说明",
+        "text": "本条提供原始英文题名、期刊、出版日期与 DOI。研究设计、证据强度和实际适用性需查阅论文并独立判断。"
+      }
+    ]
+  },
+  {
     "slug": "info-147bacd59cda27b18d84",
     "id": "147bacd59cda27b18d84",
     "title": "中国篮球协会规划与法务部高级专员纪泓序接受监察调查",
