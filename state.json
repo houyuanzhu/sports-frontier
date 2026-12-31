@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "5972b4ea452996428c34",
+      "slug": "info-5972b4ea452996428c34",
+      "url": "https://tyj.sh.gov.cn/ggtz/20261231/987bac4d75da4efebef202b34c586337.html",
+      "titleHash": "1ba2df3bc3962894e1b6b4bb74f1082a74908b14b37f8599b3e252a9021e035d",
+      "publishedAt": "2026-12-31",
+      "firstIndexedAt": "2026-12-31T06:07:17.706Z"
+    },
+    {
+      "id": "dc3719a93e3eac44c364",
+      "slug": "info-dc3719a93e3eac44c364",
+      "url": "https://www.sport.gov.cn/n315/n20001395/c30280825/content.html",
+      "titleHash": "3625ce1e7d03bfeea3ea9d34a554cc1165a756562d97d658f7fb99f684a1607a",
+      "publishedAt": "2026-12-31",
+      "firstIndexedAt": "2026-12-31T06:07:17.706Z"
+    },
+    {
+      "id": "e4095576925234d8f65f",
+      "slug": "info-e4095576925234d8f65f",
+      "url": "https://www.sport.gov.cn/n315/n20001395/c30280793/content.html",
+      "titleHash": "c06569cca3700f06b5adc145df2217155dae899448b240e51dfc03698a3ef094",
+      "publishedAt": "2026-12-31",
+      "firstIndexedAt": "2026-12-31T06:07:17.706Z"
+    },
+    {
       "id": "b5513f00790e91fa80df",
       "slug": "info-b5513f00790e91fa80df",
       "url": "https://doi.org/10.1080/14763141.2026.2783618",
@@ -442,5 +466,5 @@
       "firstIndexedAt": "2026-11-06T08:50:22.345Z"
     }
   ],
-  "lastCheckedAt": "2026-12-30T11:14:42.434Z"
+  "lastCheckedAt": "2026-12-31T06:07:17.706Z"
 }

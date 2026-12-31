@@ -1,5 +1,101 @@
 [
   {
+    "slug": "info-5972b4ea452996428c34",
+    "id": "5972b4ea452996428c34",
+    "title": "2025年上海市全民健身发展报告",
+    "summary": "来源：上海体育。本站仅整理公开标题与事实字段，完整内容请阅读官方原文。",
+    "category": "outlook",
+    "publishedAt": "2026-12-31",
+    "datePrecision": "day",
+    "publicationTimezone": "Asia/Shanghai",
+    "rawPublishedAt": "2026-12-31",
+    "source": "上海体育",
+    "sourceId": "shanghai-notices",
+    "sourceChannel": "上海市体育局·公告通知",
+    "url": "https://tyj.sh.gov.cn/ggtz/20261231/987bac4d75da4efebef202b34c586337.html",
+    "collectedAt": "2026-12-31T06:07:17.706Z",
+    "firstIndexedAt": "2026-12-31T06:07:17.706Z",
+    "demo": false,
+    "minutes": 1,
+    "art": "grid",
+    "classificationRule": "仅索引来源已发布的报告，不生成趋势结论",
+    "contentType": "official-index",
+    "contentHash": "3bbf2be444e9ca469ff72e18d2bd4197b57ec117e193a4f4f99ea48923352e07",
+    "rightsMode": "metadata-only",
+    "opportunity": null,
+    "body": [
+      {
+        "heading": "官方信息索引",
+        "text": "本条仅记录官方公开标题、来源、日期和原文入口，不转载正文、图片或附件，也不生成政策解读、科研结论或趋势预测。"
+      }
+    ],
+    "region": null
+  },
+  {
+    "slug": "info-dc3719a93e3eac44c364",
+    "id": "dc3719a93e3eac44c364",
+    "title": "体育总局 文化和旅游部关于发布“跟着赛事去旅行”2026—2027全国冰雪赛事活动目录的公告",
+    "summary": "来源：体育经济司。本站仅整理公开标题与事实字段，完整内容请阅读官方原文。",
+    "category": "headlines",
+    "publishedAt": "2026-12-31",
+    "datePrecision": "day",
+    "publicationTimezone": "Asia/Shanghai",
+    "rawPublishedAt": "2026-12-31",
+    "source": "体育经济司",
+    "sourceId": "sport-notices",
+    "sourceChannel": "国家体育总局·通知公告",
+    "url": "https://www.sport.gov.cn/n315/n20001395/c30280825/content.html",
+    "collectedAt": "2026-12-31T06:07:17.706Z",
+    "firstIndexedAt": "2026-12-31T06:07:17.706Z",
+    "demo": false,
+    "minutes": 1,
+    "art": "track",
+    "classificationRule": "已核验体育栏目默认分类",
+    "contentType": "official-index",
+    "contentHash": "1dbf403a99db0564849387e5723617470e2a4b5c0ea778127bfafa5c133547b6",
+    "rightsMode": "metadata-only",
+    "opportunity": null,
+    "body": [
+      {
+        "heading": "官方信息索引",
+        "text": "本条仅记录官方公开标题、来源、日期和原文入口，不转载正文、图片或附件，也不生成政策解读、科研结论或趋势预测。"
+      }
+    ],
+    "region": null
+  },
+  {
+    "slug": "info-e4095576925234d8f65f",
+    "id": "e4095576925234d8f65f",
+    "title": "2025年全国体育产业总规模与增加值数据公告",
+    "summary": "来源：体育经济司。本站仅整理公开标题与事实字段，完整内容请阅读官方原文。",
+    "category": "headlines",
+    "publishedAt": "2026-12-31",
+    "datePrecision": "day",
+    "publicationTimezone": "Asia/Shanghai",
+    "rawPublishedAt": "2026-12-31",
+    "source": "体育经济司",
+    "sourceId": "sport-notices",
+    "sourceChannel": "国家体育总局·通知公告",
+    "url": "https://www.sport.gov.cn/n315/n20001395/c30280793/content.html",
+    "collectedAt": "2026-12-31T06:07:17.706Z",
+    "firstIndexedAt": "2026-12-31T06:07:17.706Z",
+    "demo": false,
+    "minutes": 1,
+    "art": "track",
+    "classificationRule": "已核验体育栏目默认分类",
+    "contentType": "official-index",
+    "contentHash": "ea56f40d9573b24cef5345314ffd92ee366ea0ed89350979531290a284282af8",
+    "rightsMode": "metadata-only",
+    "opportunity": null,
+    "body": [
+      {
+        "heading": "官方信息索引",
+        "text": "本条仅记录官方公开标题、来源、日期和原文入口，不转载正文、图片或附件，也不生成政策解读、科研结论或趋势预测。"
+      }
+    ],
+    "region": null
+  },
+  {
     "slug": "info-b5513f00790e91fa80df",
     "id": "b5513f00790e91fa80df",
     "title": "Lower body and trunk kinematics of the fencing lunge: effects of weapon, competition level, and sex",
